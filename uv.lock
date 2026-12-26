@@ -485,7 +485,7 @@ target = [
 
 [package.metadata.requires-dev]
 dbt = [
-    { name = "dbt-databricks", specifier = "==1.13.1" },
+    { name = "dbt-databricks", specifier = "==1.13.2" },
     { name = "deltalake", extras = ["pyarrow"], specifier = "==1.7.0" },
 ]
 delta = [
@@ -642,7 +642,7 @@ sdist = { url = "https://files.pythonhosted.org/packages/f8/38/8a427d213b87eb2f6
 
 [[package]]
 name = "dbt-databricks"
-version = "1.13.1"
+version = "1.13.2"
 source = { registry = "https://pypi.org/simple" }
 dependencies = [
     { name = "certifi" },
@@ -656,9 +656,9 @@ dependencies = [
     { name = "packaging" },
     { name = "pydantic" },
 ]
-sdist = { url = "https://files.pythonhosted.org/packages/7e/5a/ed1d0677688354df10d8d3edb0c2e7438787aa8c6c0153d6509ba0277060/dbt_databricks-1.13.1.tar.gz", hash = "sha256:39936ec3326e4a0ad8fd4789be42f189c2051e11bc5be3303762391381aec7f5", size = 145556, upload-time = "2026-11-19T12:48:26.557Z" }
+sdist = { url = "https://files.pythonhosted.org/packages/b1/fa/21b6e7cbc6411b566bd593b4ff10083a557a06e44d39b62c4fcaf0903684/dbt_databricks-1.13.2.tar.gz", hash = "sha256:51bce38fc1ef928bc9b280b90771097744ca079777709d3426e76bb7566fb8f0", size = 145214, upload-time = "2026-12-18T08:52:05.757Z" }
 wheels = [
-    { url = "https://files.pythonhosted.org/packages/11/ec/8e97e9bc62954519aee634cd52c860737f25424cf7eabc098f4f4ab7eeb1/dbt_databricks-1.13.1-py3-none-any.whl", hash = "sha256:70630eab576771925bd95be8364f2db938392210a7db1d533bdcd41b7d837f24", size = 209146, upload-time = "2026-11-19T12:48:25.217Z" },
+    { url = "https://files.pythonhosted.org/packages/97/1e/441091936180e4175bd1837dddb18763b2c3df0d7da34bf9951546be0adb/dbt_databricks-1.13.2-py3-none-any.whl", hash = "sha256:354350bd7188d5d0342e5ed2b99539ad8aaba89253c8db9b9435d473eba613aa", size = 208884, upload-time = "2026-12-18T08:52:04.729Z" },
 ]
 
 [[package]]
